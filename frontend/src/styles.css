@@ -1,0 +1,74 @@
+:root {
+  --bg: #0f172a;
+  --panel: #0b1220;
+  --muted: #94a3b8;
+  --accent: #7c3aed;
+  --glass: rgba(255,255,255,0.03);
+  --text: #e6eef8;
+  --input-bg: rgba(255,255,255,0.03);
+}
+.dark {
+  --bg: #0f172a;
+  --panel: #0b1220;
+  --text: #e6eef8;
+  --input-bg: rgba(255,255,255,0.03);
+}
+.light {
+  --bg: #f6f8fb;
+  --panel: #ffffff;
+  --text: #0b1220;
+  --input-bg: #f3f4f6;
+}
+*{box-sizing:border-box}
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  height: 100vh;
+}
+.app {
+  display: grid;
+  grid-template-columns: 260px 1fr 480px;
+  gap: 12px;
+  padding: 12px;
+  height: calc(100vh - 24px);
+}
+.panel {
+  background: var(--panel);
+  border-radius: 8px;
+  padding: 12px;
+  overflow: auto;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+}
+.header {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:8px;
+}
+.brand {font-weight:700; color:var(--accent)}
+.file-list {margin-top:8px}
+.file-item {
+  padding:8px;
+  border-radius:6px;
+  cursor:pointer;
+  color: var(--text);
+}
+.file-item:hover {background:var(--glass)}
+.file-item.active {background:rgba(124,58,237,0.12)}
+.controls {display:flex; gap:8px; margin-top:8px}
+.btn {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border:1px solid rgba(255,255,255,0.04);
+  padding:8px 10px;
+  border-radius:6px;
+  cursor:pointer;
+  color: var(--text);
+}
+.topbar {display:flex; gap:8px; align-items:center; justify-content:space-between; margin-bottom:8px}
+.editor-area {height: calc(100vh - 120px)}
+.preview-area {height: calc(100vh - 48px)}
+.save-row {display:flex; gap:8px; align-items:center}
+.small {font-size:12px; color:var(--muted)}
+.input {background:var(--input-bg); border:1px solid rgba(255,255,255,0.04); padding:6px 8px; border-radius:6px; color:var(--text)}
